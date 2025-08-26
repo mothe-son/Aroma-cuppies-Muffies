@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aroma Cuppies & Muffies - Combined Page</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f7f3ef url('IMG-20250820-WA0012.jpg') no-repeat center center fixed;
+      background-size: cover;
+      margin: 0;
+      padding: 0;
+    }
+    nav {
+      background: #a0522d;
+      padding: 18px 0;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(160,82,45,0.08);
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 22px;
+      font-size: 1.2em;
+      font-weight: bold;
+      letter-spacing: 1px;
+      transition: color 0.2s;
+    }
+    nav a:hover {
+      color: #ffb347;
+    }
+    .section {
+      max-width: 700px;
+      margin: 48px auto 0 auto;
+      background: #fff;
+      padding: 36px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(160,82,45,0.10);
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    h1, h2 {
+      color: #a0522d;
+    }
+    .home-img {
+      margin-top: 28px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(160,82,45,0.10);
+    }
+    .about-text {
+      color: #333;
+      font-size: 1.15em;
+      margin-bottom: 28px;
+      text-align: center;
+    }
+    .team {
+      margin-top: 32px;
+      text-align: center;
+    }
+    .team-list {
+      display: flex;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    .team-member {
+      background: #f7e6d4;
+      padding: 18px 24px;
+      border-radius: 8px;
+      min-width: 160px;
+      box-shadow: 0 1px 4px rgba(160,82,45,0.08);
+    }
+    .team-member h3 {
+      margin: 0 0 6px 0;
+      color: #a0522d;
+      font-size: 1.1em;
+    }
+    .team-member p {
+      margin: 0;
+      color: #333;
+      font-size: 0.98em;
+    }
+    form {
+      margin-top: 18px;
+    }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: bold;
+      color: #a0522d;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 9px;
+      margin-bottom: 18px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+      font-family: inherit;
+    }
+    button {
+      padding: 11px 24px;
+      background: #a0522d;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+    button:hover {
+      background: #ffb347;
+      color: #a0522d;
+    }
+  </style>
+</head>
+<body>
+  <img src="Logo.jpg" alt="Aroma Cuppies & Muffies Logo" width="90" style="position:fixed; top:24px; left:24px; border-radius:50%; box-shadow:0 2px 8px rgba(160,82,45,0.10); z-index:1000; background:#fff; padding:6px;">
+  <nav>
+    <a href="#home">HOME</a> |
+    <a href="#contact">CONTACT US</a> |
+    <a href="#about">ABOUT US</a>
+  </nav>
+
+  <!-- Home Section -->
+  <div class="section" id="home">
+    <h1>Welcome to Aroma Cuppies & Muffies</h1>
+    <p>
+      Discover the delightful world of Aroma Cuppies & Muffies! We offer a variety of delicious cupcakes and muffins, baked fresh with love and the finest ingredients. Explore our menu, learn about our story, and get in touch for your next sweet treat!
+    </p>
+    <img src="cupcake.jpg" alt="Aroma Cuppies & Muffies" width="220" class="home-img">
+    <div style="margin-top:36px; text-align:center;">
+      <blockquote style="font-size:1.15em; color:#a0522d; font-style:italic; margin-bottom:18px;">
+        "An event without cake is just a meeting."
+      </blockquote>
+      <h2 style="color:#a0522d; margin-bottom:10px;">Order Aroma Cuppies & Muffies</h2>
+      <ul style="list-style:none; padding:0; font-size:1.08em; color:#333;">
+        <li><strong>Wedding Cake</strong> - K50.00</li>
+        <li><strong>Birthday Cake</strong> - K50.00</li>
+        <li><strong>Anniversary Cake</strong> - K50.00</li>
+        <li><strong>Muffiny and More</strong> - K60.00 per Muffin</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Contact Us Section -->
+  <div class="section" id="contact">
+    <img src="cupcake.jpg" alt="Aroma Cuppies & Muffies" width="120" style="display:block; margin: 0 auto 18px auto; border-radius: 10px; box-shadow: 0 2px 8px rgba(160,82,45,0.10);">
+    <h2>Contact Aroma Cuppies & Muffies</h2>
+    <p style="text-align:center; color:#a0522d; font-size:1.1em; margin-bottom:18px;">
+      Phone: <a href="tel:72918528" style="color:#a0522d; text-decoration:underline;">72918528</a><br>
+      Email: <a href="mailto:ilaverg@gmail.com" style="color:#a0522d; text-decoration:underline;">ilaverg@gmail.com</a>
+    </p>
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+
+  <!-- About Us Section -->
+  <div class="section" id="about">
+    <h2>About Aroma Cuppies & Muffies</h2>
+    <div class="about-text">
+      <p>
+        Aroma Cuppies & Muffies is dedicated to bringing you the freshest, most delicious cupcakes and muffins in town! Our passion for baking is matched only by our commitment to quality and customer satisfaction. Whether you're celebrating a special occasion or just want to treat yourself, we have something for everyone.
+      </p>
+      <p>
+        Founded by a team of baking enthusiasts, Aroma Cuppies & Muffies has grown into a beloved local bakery known for its creative flavors and warm, welcoming atmosphere. Thank you for being part of our story!
+      </p>
+    </div>
+    <div class="team">
+      <h3>Meet Our Team</h3>
+      <div class="team-list">
+        <div class="team-member">
+          <h3>Grace Illa Vere.</h3>
+          <p>Founder & Head Baker</p>
+        </div>
+        <div class="team-member">
+          <h3>Hannaniah Vere.</h3>
+          <p>Pastry Chef</p>
+        </div>
+        <div class="team-member">
+          <h3>Monalisa Embi.</h3>
+          <p>Customer Relations</p>
+        </div>
+      </div>
+    </div>
+    <div style="margin-top:32px; text-align:center; color:#a0522d; font-size:1.1em;">
+      <strong>Location:</strong> Butibum Road, Hengali Village, Lae 411, Morobe Province, Papua New Guinea
+    </div>
+  </div>
+</body>
+</html>
